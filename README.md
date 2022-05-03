@@ -4,7 +4,7 @@ A motorbike helmet that notices a crash and calls for help. A vibration sensor i
 
 Built in May 2022.
 
-The source code and project documents are not public because this work was done for someone else. This repo only shows what the project does, my part in it and some images.
+The firmware source code is not public because this work was done for someone else. This repo only shows what the project does, my part in it and some images.
 
 ![Schematic](images/schematic.png)
 
@@ -17,3 +17,16 @@ The source code and project documents are not public because this work was done 
 - L7805 regulator from a 9 V supply, status LEDs
 
 ![PCB](images/pcb.png)
+
+## How it works
+1. The rider turns the system on with the start button, and the helmet keeps watching the vibration (crash) sensor and the GPS module.
+2. If the sensor detects a hard impact, the helmet sounds an alarm for 10 seconds and gives the rider a chance to reset it, so a false alarm does not send an alert.
+3. If nobody resets it, the GSM module sends the rider's GPS location by SMS to relatives and to the nearest hospital, and the data also goes to a phone app for the family.
+4. The helmet runs from a rechargeable Li-ion battery, with optional wireless charging.
+
+## Diagrams
+- [Flowchart and system block diagram (PDF)](docs/smart-helmet-flowcharts.pdf)
+
+| Accident detection flowchart | System block diagram |
+|---|---|
+| ![](images/accident-detection-flowchart.png) | ![](images/system-block-diagram.png) |
