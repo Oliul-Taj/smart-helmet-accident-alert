@@ -1,10 +1,10 @@
 # Smart Helmet with Accident Alert
 
-A motorbike helmet that notices a crash and calls for help. A vibration sensor in the helmet detects a hard impact, the microcontroller reads the rider's position from a GPS module, and a SIM800L GSM module sends the location by SMS to saved contacts. I helped with the circuit and PCB.
+A motorbike helmet that notices a crash and calls for help. A vibration sensor in the helmet detects a hard impact, the microcontroller reads the rider's position from a GPS module, and a SIM800L GSM module sends the location by SMS to saved contacts. It was a team project led by Samin Yeasir Hasan. I worked on it as a collaborator and helped with the circuit and PCB.
 
 Built in May 2022.
 
-The firmware source code is not public because this work was done for someone else. This repo only shows what the project does, my part in it and some images.
+The firmware source code is not public. This repo is a showcase of what the project does, my part in it and some images.
 
 ![Schematic](images/schematic.png)
 
@@ -30,3 +30,7 @@ The firmware source code is not public because this work was done for someone el
 | Accident detection flowchart | System block diagram |
 |---|---|
 | ![](images/accident-detection-flowchart.png) | ![](images/system-block-diagram.png) |
+
+## Team
+- Lead: Samin Yeasir Hasan
+- Collaborator: Mir Oliul Pasha Taj
