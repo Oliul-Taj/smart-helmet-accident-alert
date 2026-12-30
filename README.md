@@ -14,6 +14,12 @@ Built in May 2022.
   <img src="images/schematic.png" width="760" alt="Smart Helmet circuit schematic">
 </p>
 
+## Status and comparison
+
+- **Status:** Completed hardware prototype and design documentation; not deployed as a public service.
+- **Collaboration:** Collaboration is invited — open an issue or pull request, or reach out via my [GitHub profile](https://github.com/Oliul-Taj).
+- **Comparison:** Unlike smartphone-dependent crash sensors such as [Specialized ANGi](https://www.specialized.com/us/en/angi), this ATmega8L design integrates a vibration sensor, GPS receiver, and SIM800L GSM module directly on the helmet PCB so crash coordinates are sent via standalone SMS without requiring a paired phone app or mobile data.
+
 ## Hardware
 - ATmega8L microcontroller with 16 MHz crystal
 - Vibration (impact) sensor
